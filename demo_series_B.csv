@@ -1,0 +1,7 @@
+组别,条件名称,水含量(ppm),压强(Bar),温度(°C),总体积(m³),时间,备注
+1,Series B Point 1,1200.0,2.0,20.0,0.06,0,Experiment Series B
+2,Series B Point 2,1300.0,2.1,21.0,0.06,1,Experiment Series B
+3,Series B Point 3,1400.0,2.2,22.0,0.06,2,Experiment Series B
+4,Series B Point 4,1500.0,2.3,23.0,0.06,3,Experiment Series B
+5,Series B Point 5,1600.0,2.4,24.0,0.06,4,Experiment Series B
+6,Series B Point 6,1700.0,2.5,25.0,0.06,5,Experiment Series B

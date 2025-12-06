@@ -1,0 +1,7 @@
+组别,条件名称,水含量(ppm),压强(Bar),温度(°C),总体积(m³),时间,备注
+1,Series C Point 1,1800.0,3.2,32.0,0.04,0,Experiment Series C
+2,Series C Point 2,1850.0,3.3,33.0,0.04,1,Experiment Series C
+3,Series C Point 3,1900.0,3.4,34.0,0.04,2,Experiment Series C
+4,Series C Point 4,1950.0,3.5,35.0,0.04,3,Experiment Series C
+5,Series C Point 5,2000.0,3.6,36.0,0.04,4,Experiment Series C
+6,Series C Point 6,2050.0,3.7,37.0,0.04,5,Experiment Series C
